@@ -1,0 +1,67 @@
+Dec 18 09:41:30 turku-server sshd[5541]: Accepted password for chathura from 85.76.12.40 port 49370 ssh2
+Dec 18 13:12:04 turku-server sshd[2071]: Accepted password for aino from 85.76.12.41 port 48336 ssh2
+Dec 18 17:52:34 turku-server sshd[6456]: Accepted password for matti from 91.152.8.20 port 48287 ssh2
+Dec 19 09:23:53 turku-server sshd[7601]: Accepted password for chathura from 85.76.12.40 port 46007 ssh2
+Dec 19 10:15:03 turku-server sshd[7846]: Failed password for aino from 85.76.12.41 port 41727 ssh2
+Dec 19 13:15:58 turku-server sshd[4929]: Accepted password for aino from 85.76.12.41 port 56094 ssh2
+Dec 19 17:52:04 turku-server sshd[2289]: Accepted password for matti from 91.152.8.20 port 53933 ssh2
+Dec 20 02:10:00 turku-server sshd[7812]: Failed password for invalid user ubuntu from 45.155.204.17 port 42129 ssh2
+Dec 20 02:10:17 turku-server sshd[8171]: Failed password for invalid user admin from 45.155.204.17 port 55322 ssh2
+Dec 20 02:10:34 turku-server sshd[1207]: Failed password for invalid user admin from 45.155.204.17 port 51827 ssh2
+Dec 20 02:11:08 turku-server sshd[6855]: Failed password for invalid user admin from 45.155.204.17 port 56923 ssh2
+Dec 20 02:11:25 turku-server sshd[9476]: Failed password for invalid user root from 45.155.204.17 port 48167 ssh2
+Dec 20 02:11:51 turku-server sshd[5348]: Failed password for invalid user root from 45.155.204.17 port 45823 ssh2
+Dec 20 02:12:16 turku-server sshd[1937]: Failed password for invalid user admin from 45.155.204.17 port 52880 ssh2
+Dec 20 02:12:42 turku-server sshd[4407]: Failed password for invalid user root from 45.155.204.17 port 56028 ssh2
+Dec 20 02:12:59 turku-server sshd[2498]: Failed password for invalid user ubuntu from 45.155.204.17 port 50963 ssh2
+Dec 20 02:13:07 turku-server sshd[8593]: Failed password for invalid user admin from 45.155.204.17 port 49331 ssh2
+Dec 20 02:13:33 turku-server sshd[2872]: Failed password for invalid user admin from 45.155.204.17 port 49894 ssh2
+Dec 20 02:13:50 turku-server sshd[2350]: Failed password for invalid user admin from 45.155.204.17 port 49824 ssh2
+Dec 20 02:14:24 turku-server sshd[2922]: Failed password for invalid user ubuntu from 45.155.204.17 port 59197 ssh2
+Dec 20 02:14:41 turku-server sshd[5668]: Failed password for invalid user root from 45.155.204.17 port 47097 ssh2
+Dec 20 02:14:58 turku-server sshd[9890]: Failed password for invalid user admin from 45.155.204.17 port 43962 ssh2
+Dec 20 02:15:15 turku-server sshd[1942]: Failed password for invalid user root from 45.155.204.17 port 52218 ssh2
+Dec 20 02:15:32 turku-server sshd[5852]: Failed password for invalid user root from 45.155.204.17 port 43181 ssh2
+Dec 20 02:15:49 turku-server sshd[7928]: Failed password for invalid user root from 45.155.204.17 port 53455 ssh2
+Dec 20 02:16:06 turku-server sshd[8546]: Failed password for invalid user ubuntu from 45.155.204.17 port 40113 ssh2
+Dec 20 02:16:23 turku-server sshd[6762]: Failed password for invalid user root from 45.155.204.17 port 40476 ssh2
+Dec 20 02:16:40 turku-server sshd[4116]: Failed password for invalid user ubuntu from 45.155.204.17 port 47433 ssh2
+Dec 20 02:17:14 turku-server sshd[2028]: Failed password for invalid user admin from 45.155.204.17 port 51300 ssh2
+Dec 20 02:17:31 turku-server sshd[4005]: Failed password for invalid user root from 45.155.204.17 port 42049 ssh2
+Dec 20 02:17:57 turku-server sshd[4142]: Failed password for invalid user admin from 45.155.204.17 port 50792 ssh2
+Dec 20 02:18:05 turku-server sshd[8575]: Failed password for invalid user root from 45.155.204.17 port 59819 ssh2
+Dec 20 02:18:22 turku-server sshd[2679]: Failed password for invalid user admin from 45.155.204.17 port 47617 ssh2
+Dec 20 02:18:48 turku-server sshd[5824]: Failed password for invalid user root from 45.155.204.17 port 47626 ssh2
+Dec 20 02:19:39 turku-server sshd[7037]: Failed password for invalid user ubuntu from 45.155.204.17 port 49187 ssh2
+Dec 20 09:42:28 turku-server sshd[6729]: Accepted password for chathura from 85.76.12.40 port 40396 ssh2
+Dec 20 13:54:52 turku-server sshd[8839]: Accepted password for aino from 85.76.12.41 port 48288 ssh2
+Dec 20 17:08:39 turku-server sshd[6535]: Accepted password for matti from 91.152.8.20 port 59989 ssh2
+Dec 21 09:41:14 turku-server sshd[9589]: Accepted password for chathura from 85.76.12.40 port 44619 ssh2
+Dec 21 10:15:03 turku-server sshd[3788]: Failed password for aino from 85.76.12.41 port 55059 ssh2
+Dec 21 13:06:25 turku-server sshd[5948]: Accepted password for aino from 85.76.12.41 port 41231 ssh2
+Dec 21 17:49:43 turku-server sshd[9691]: Accepted password for matti from 91.152.8.20 port 42782 ssh2
+Dec 21 21:05:00 turku-server sshd[1497]: Failed password for chathura from 193.32.162.88 port 56087 ssh2
+Dec 21 21:05:23 turku-server sshd[3642]: Failed password for chathura from 193.32.162.88 port 50233 ssh2
+Dec 21 21:06:09 turku-server sshd[4503]: Failed password for chathura from 193.32.162.88 port 54325 ssh2
+Dec 21 21:06:46 turku-server sshd[9764]: Failed password for chathura from 193.32.162.88 port 55317 ssh2
+Dec 21 21:07:32 turku-server sshd[5980]: Failed password for chathura from 193.32.162.88 port 46667 ssh2
+Dec 21 21:07:55 turku-server sshd[9345]: Failed password for chathura from 193.32.162.88 port 44922 ssh2
+Dec 21 21:08:18 turku-server sshd[6440]: Failed password for chathura from 193.32.162.88 port 58630 ssh2
+Dec 21 21:08:41 turku-server sshd[1951]: Failed password for chathura from 193.32.162.88 port 47431 ssh2
+Dec 21 21:09:04 turku-server sshd[3047]: Failed password for chathura from 193.32.162.88 port 55379 ssh2
+Dec 21 21:09:27 turku-server sshd[2298]: Failed password for chathura from 193.32.162.88 port 47999 ssh2
+Dec 21 21:10:13 turku-server sshd[6016]: Failed password for chathura from 193.32.162.88 port 41430 ssh2
+Dec 21 21:10:50 turku-server sshd[8106]: Failed password for chathura from 193.32.162.88 port 50417 ssh2
+Dec 21 21:11:36 turku-server sshd[3067]: Failed password for chathura from 193.32.162.88 port 43390 ssh2
+Dec 21 21:11:59 turku-server sshd[7563]: Failed password for chathura from 193.32.162.88 port 42845 ssh2
+Dec 21 21:14:42 turku-server sshd[7134]: Accepted password for chathura from 193.32.162.88 port 46688 ssh2
+Dec 22 03:47:11 turku-server sshd[3718]: Accepted password for matti from 103.75.201.9 port 57885 ssh2
+Dec 22 09:45:09 turku-server sshd[5342]: Accepted password for chathura from 85.76.12.40 port 57704 ssh2
+Dec 22 13:03:11 turku-server sshd[1246]: Accepted password for aino from 85.76.12.41 port 54813 ssh2
+Dec 22 15:20:07 turku-server sshd[1332]: Failed password for aino from 185.220.101.4 port 46140 ssh2
+Dec 22 15:24:07 turku-server sshd[8274]: Failed password for matti from 185.220.101.4 port 41655 ssh2
+Dec 22 15:28:07 turku-server sshd[9537]: Failed password for chathura from 185.220.101.4 port 54544 ssh2
+Dec 22 15:32:07 turku-server sshd[1830]: Failed password for pekka from 185.220.101.4 port 47270 ssh2
+Dec 22 15:36:07 turku-server sshd[5592]: Failed password for sanna from 185.220.101.4 port 57706 ssh2
+Dec 22 15:40:07 turku-server sshd[4320]: Failed password for juhani from 185.220.101.4 port 43088 ssh2
+Dec 22 17:49:09 turku-server sshd[6674]: Accepted password for matti from 91.152.8.20 port 58811 ssh2
