@@ -1,0 +1,6 @@
+severity,rule,source_ip,usernames,count,first_seen,last_seen,description,recommendation
+critical,success_after_failures,193.32.162.88,chathura,15,2026-12-21 21:05:00,2026-12-21 21:14:42,Successful login for chathura from 193.32.162.88 after 14 failures,"Treat as possible account compromise: force password reset, revoke sessions, review activity."
+high,brute_force,45.155.204.17,admin;root;ubuntu,28,2026-12-20 02:10:00,2026-12-20 02:19:39,28 failed logins from 45.155.204.17 within 10 minutes,Block or rate-limit the source IP and check whether any login succeeded.
+high,brute_force,193.32.162.88,chathura,14,2026-12-21 21:05:00,2026-12-21 21:11:59,14 failed logins from 193.32.162.88 within 10 minutes,Block or rate-limit the source IP and check whether any login succeeded.
+high,password_spraying,185.220.101.4,aino;chathura;juhani;matti;pekka;sanna,6,2026-12-22 15:20:07,2026-12-22 15:40:07,Failures against 6 different users from 185.220.101.4 within 60 minutes,Check for successful logins from this IP and enforce MFA / password policy.
+medium,off_hours_new_ip,103.75.201.9,matti,1,2026-12-22 03:47:11,2026-12-22 03:47:11,Off-hours login for matti at 03:47 from previously unseen IP 103.75.201.9,Confirm with the user whether this login was expected.
